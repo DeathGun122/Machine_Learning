@@ -12,6 +12,8 @@ Data Analytics and Machine Learning projects covering essential topics such as E
 * Explored ensemble methods including Bagging, Boosting, and Stacking to improve model performance
 * Implemented and evaluated a Stacking ensemble model for improved predictive performance
 * Implemented and evaluated a Random Forest model for improved predictive performance
+* Implemented and evaluated a Gradient Boosting model like AdaBoost and XGBoost for improved predictive performance
+* 
 
 ### Duration:
 07.12.2026 - Present
